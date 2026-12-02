@@ -1,0 +1,6 @@
+{
+  "name": "Google AI Studio",
+  "description": "Interactive developer platform and prototyping workbench for building with Gemini generative AI models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
